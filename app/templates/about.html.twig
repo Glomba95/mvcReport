@@ -1,0 +1,25 @@
+{% extends "base.html.twig" %}
+
+{% block title %}About{% endblock %}
+
+{% block body %}
+    {# TODO Skapa en route /about som berättar om kursen mvc och dess syfte. Länka till kursens Git-repo. Lägg till en representativ bild. Skapa ytterligare en länk som leder till ditt egna GitHub-repo. Sidan skall ha två kolumner. #}
+
+    <h1>About</h1>
+    <div class="row">
+        <div class="col1">
+            <p>
+                Denna sida är är skapad som ett skolarbete för Blekinge Tekniska Högskolas kurs MVC. 
+                
+                "Kursen Objektorienterade webbteknologier, a.k.a. mvc, fokuserar på objektorienterade programmeringstekniker i programmeringsspråket PHP. Klassiska objektorienterade konstruktioner hanteras tillsammans med objektorienterad programmering i webbaserat ramverk tillsammans med databaser samt enhetstestning." 
+            </p>
+        </div>
+        <div class="col2">
+            <a href="{{ asset('img/code.jpg') }}">
+                <img src="{{ asset('img/code.jpg') }}" alt="">
+            </a>
+            <a href="https://github.com/Glomba95/mvcReport">Sidans GitHub-repo</a>
+            <a href="https://github.com/dbwebb-se/mvc">Kursens GitHub-repo</a>
+        </div>
+    </div>
+{% endblock %}

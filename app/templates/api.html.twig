@@ -1,0 +1,20 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Json API{% endblock %}
+
+{% block body %}
+
+    <h1>JSON API</h1>
+
+    <p>Denna sida presenterar en smmanställning av alla JSON routes som erbjuds.</p>
+
+    <h2>Routes</h2>
+
+    <h3>GET /api/quote</h3>
+
+    <p>Denna route returnerar ett slumpmässigt citat i JSON-format tillsammans med datum och tidsstämpel</p>
+
+    <a href="{{ path('json_quote') }}">/api/quote</a>
+    
+
+{% endblock %}

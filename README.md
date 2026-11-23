@@ -1,0 +1,1 @@
+<!-- TODO Se till att göra början på en snygg och innehållsrik README fil. Lägg till en bild överst i filen och tydliga rubriker samt en instruktion om hur man klonar repot och kommer igång med att köra webbplatsen. -->
