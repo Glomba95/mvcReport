@@ -3,18 +3,19 @@
 {% block title %}Json API{% endblock %}
 
 {% block body %}
+    <div class="sub-page-container">
+        <h1>JSON API</h1>
 
-    <h1>JSON API</h1>
+        <p>Denna sida presenterar en smmanställning av alla JSON routes som erbjuds.</p>
 
-    <p>Denna sida presenterar en smmanställning av alla JSON routes som erbjuds.</p>
+        <h2>Routes</h2>
 
-    <h2>Routes</h2>
+        <h3>GET /api/quote</h3>
 
-    <h3>GET /api/quote</h3>
+        <p>Denna route returnerar ett slumpmässigt citat i JSON-format tillsammans med datum och tidsstämpel</p>
 
-    <p>Denna route returnerar ett slumpmässigt citat i JSON-format tillsammans med datum och tidsstämpel</p>
-
-    <a href="{{ path('json_quote') }}">/api/quote</a>
+        <a href="{{ path('json_quote') }}">/api/quote</a>
+    </div>
     
 
 {% endblock %}

@@ -7,6 +7,8 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        
         {% block stylesheets %}
             {{ encore_entry_link_tags('app') }}
         {% endblock %}
@@ -25,25 +27,24 @@
     </head>
     <body>
         <div class="page-container">
-            {# <header class="site-header" style="background-image: url({{ asset('img/background.jpg') }})"> #}
             <header class="site-header">
                 <span class="site-title">Ebba Amnehagen MVC</span>
+                <nav class="main-navbar">
+                    <ul>
+                        <li><a href="{{ path('home') }}">Home</a></li>
+                        <li><a href="{{ path('about') }}">About</a></li>
+                        <li><a href="{{ path('report') }}">Report</a></li>
+                        <li><a href="{{ path('lucky') }}">Lucky</a></li>
+                        <li><a href="{{ path('api_index') }}">API</a></li>
+                    </ul>
+                </nav>
             </header>
-            <nav class="main-navbar">
-                <ul>
-                    <li><a href="{{ path('home') }}">Home</a></li>
-                    <li><a href="{{ path('about') }}">About</a></li>
-                    <li><a href="{{ path('report') }}">Report</a></li>
-                    <li><a href="{{ path('lucky') }}">Lucky</a></li>
-                    <li><a href="{{ path('api_index') }}">API</a></li>
-                </ul>
-            </nav>
             <main>
             {% block body %}{% endblock %}
             </main>
-        </body>
-        <footer class="site-footer">
-            <p>Footer</p>
-        </footer>
-    </div>
+            <footer class="site-footer">
+                <a href="https://github.com/Glomba95/mvcReport"><i class="fa-brands fa-github"></i></a>
+            </footer>
+        </div>
+    </body>
 </html>

@@ -3,12 +3,15 @@
 {% block title %}Lucky{% endblock %}
 
 {% block body %}
-    {# TODO Skapa en ny route /lucky som visar något dynamiskt värde när man laddar om sidan tillsammans med en/flera bilder. Det kan vara ett “lucky number” men kanske kan du hitta på något annat spännande att visa upp i sidan. Gör sidan lite snygg och stylad, kanske till och med lite “crazy”. Se om du kan vara lite kreativ. #}
+    <div class="sub-page-container">
+        <h1>Lucky</h1>
+        
+        <img src="{{ asset('img/fortune.png') }}" alt="Lyckokaka" class="fortune-image" width="150">
 
-    <h1>Lucky</h1>
-    
-    {# <p>An image which can be clicked on.</p>
-    <a href="{{ asset('img/glider.svg') }}">
-        <img src="{{ asset('img/glider.svg') }}" alt="">
-    </a> #}
+        <div class="fortune-message">
+            <span class="fortune-header">YOUR FORTUNE</span>
+            <p>"{{ prophecy }}"</p>
+        </div>
+    </div>
+
 {% endblock %}

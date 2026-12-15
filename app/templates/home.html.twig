@@ -3,11 +3,22 @@
 {% block title %}Home{% endblock %}
 
 {% block body %}
-    {# TODO Skapa en route / som ger en presentation av dig själv inklusive en bild. Det är okey att vara anonym och hitta på en figur att presentera. #}
-    <h1>Home</h1>
-    
-    {# <p>An image which can be clicked on.</p>
-    <a href="{{ asset('img/glider.svg') }}">
-        <img src="{{ asset('img/glider.svg') }}" alt="">
-    </a> #}
+    <div class="sub-page-container home">
+        <div class="row">
+            <div class="col1">            
+                <img src="{{ asset('img/me.jpg') }}" alt="Självporträtt">
+            </div>
+            <div class="col2">
+                <h1 class="home-title">Om mig</h1>
+
+                <p>Mitt namn är Ebba och jag är en kreativ och lösningsorienterad person med ett stort intresse för teknik, formgivning och att ta reda på hur saker fungerar. Jag uppskattar utmaningar, nya perspektiv och möjligheten att lära mig något nytt. På fritiden ägnar jag mig gärna åt diverse kreativa projekt, läser om historia eller funderar över sådant som rimligen inte borde kräva så mycket eftertanke.
+
+                Jag har alltid haft en förmåga att hitta ovanliga lösningar på vardagliga problem. Det har vid ett par tillfällen lett till att jag behövt förklara för grannar varför det står en byrå i trädgården och varför den är märkt med koordinater. Det var en tillfällig åtgärd. Byrån har sedan dess fått permanent uppehållstillstånd.
+
+                Jag betraktar mig själv som relativt välorganiserad, även om min definition av ordning har ifrågasatts av personer med begränsad förståelse för avancerad stapling. Jag har också en särskild talang för att hamna i situationer där jag plötsligt ansvarar för något jag inte minns att jag tackat ja till. Senast gällde det en mindre kommunal fontän, tre meter sammetstyg och en man som presenterade sig som vice ordförande för den nordiska kommittén för borttappade minuter.
+
+                På lång sikt hoppas jag kunna fortsätta utvecklas, skapa intressanta saker och bidra med något meningsfullt till omvärlden. Om möjligt utan att behöva vittna inför fler kommittéer. Jag har redan lämnat in min redogörelse för fontänen och anser att frågan därmed är avslutad.</p> 
+            </div> 
+        </div>
+    </div>
 {% endblock %}

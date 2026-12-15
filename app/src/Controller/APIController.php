@@ -18,11 +18,11 @@ class APIController extends AbstractController
     #[Route('/api/quote', name: 'json_quote')]
     public function quote(): JsonResponse
     {
-        // TODO Fixa citat
         $quotes = [
-            'Citat 1',
-            'Citat 2',
-            'Citat 3'
+            '"Not all those who wander are lost." — J.R.R. Tolkien',
+            '"A day without sunshine is like, you know, night." — Steve Martin',
+            '"Outside of a dog, a book is man\'s best friend. Inside of a dog it\'s too dark to read." — Groucho Marx',
+            '"I intend to live forever—so far, so good." — Steven Wright'
         ];
 
         $quote = $quotes[array_rand($quotes)];
@@ -35,8 +35,11 @@ class APIController extends AbstractController
 
         $response = new JsonResponse($data);
         $response->setEncodingOptions(
-            $response->getEncodingOptions() | JSON_PRETTY_PRINT
+            JSON_PRETTY_PRINT
+            | JSON_UNESCAPED_UNICODE
+            | JSON_UNESCAPED_SLASHES
         );
+        
         return $response;
     }
 }
