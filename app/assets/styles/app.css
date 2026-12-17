@@ -207,6 +207,18 @@ img {
     margin-left: 70%;
 }
 
+.report {
+    width: 70%;
+}
+
+.report h2 {
+    margin-left: 1.5rem;
+}
+
+.report p {
+    margin-left: 2rem;
+}
+
 .site-footer {
     background-color: #333;
     color: #513F46;
