@@ -22,7 +22,7 @@ class APIController extends AbstractController
             '"Not all those who wander are lost." — J.R.R. Tolkien',
             '"A day without sunshine is like, you know, night." — Steve Martin',
             '"Outside of a dog, a book is man\'s best friend. Inside of a dog it\'s too dark to read." — Groucho Marx',
-            '"I intend to live forever—so far, so good." — Steven Wright'
+            '"I intend to live forever—so far, so good." — Steven Wright',
         ];
 
         $quote = $quotes[array_rand($quotes)];
@@ -30,7 +30,7 @@ class APIController extends AbstractController
         $data = [
             'quote' => $quote,
             'date' => date('Y-m-d'),
-            'timestamp' => time()
+            'timestamp' => time(),
         ];
 
         $response = new JsonResponse($data);
@@ -39,7 +39,7 @@ class APIController extends AbstractController
             | JSON_UNESCAPED_UNICODE
             | JSON_UNESCAPED_SLASHES
         );
-        
+
         return $response;
     }
 }

@@ -9,6 +9,10 @@
 /vendor/
 ###< symfony/framework-bundle ###
 
+/tools/**/vendor/
+/tools/**/composer.lock
+.php-cs-fixer.cache
+
 ###> phpunit/phpunit ###
 /phpunit.xml
 /.phpunit.cache/
@@ -25,3 +29,6 @@
 npm-debug.log
 yarn-error.log
 ###< symfony/webpack-encore-bundle ###
+
+# PHP CS Fixer configuration
+/.php-cs-fixer.php

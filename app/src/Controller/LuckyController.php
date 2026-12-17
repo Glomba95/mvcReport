@@ -23,7 +23,7 @@ class LuckyController extends AbstractController
         $prophecy = $prophecies[array_rand($prophecies)];
 
         $data = [
-            'prophecy' => $prophecy
+            'prophecy' => $prophecy,
         ];
 
         return $this->render('lucky.html.twig', $data);
