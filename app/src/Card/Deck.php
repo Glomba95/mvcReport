@@ -2,6 +2,8 @@
 
 namespace App\Card;
 
+use App\Card\Card;
+
 class Deck
 {
     protected array $cards = [];
@@ -38,9 +40,14 @@ class Deck
         }
     }
 
-    public function getDeck(): array
+    public function getCards(): array
     {
         return $this->cards;
+    }
+
+    public function getDeckSize(): int
+    {
+        return count($this->cards);
     }
 
     public function shuffle(): void

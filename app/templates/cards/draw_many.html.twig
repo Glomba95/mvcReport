@@ -1,0 +1,19 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Draw Cards{% endblock %}
+
+{% block body %}
+    <div class="sub-page-container cards">
+        <h1>Draw Cards</h1>
+
+        <p>Cards drawn: {{ hand.getHandSize() }}</p>
+
+        <div class="drawn-cards">
+            {% for card in hand.getHand() %}
+                <span>{{ card.getUnicodeSymbol() }}</span>
+            {% endfor %}
+        </div>
+
+        <p>Cards remaining: {{ remaining }}</p>
+    </div>
+{% endblock %}

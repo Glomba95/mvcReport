@@ -15,4 +15,9 @@ class Hand
     {
         return $this->cards;
     }
+
+    public function getHandSize(): int
+    {
+        return count($this->cards);
+    }
 }

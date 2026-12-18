@@ -51,9 +51,14 @@ class Card
         if ($this->value === 'Joker') {
             return mb_chr(0x1F0CF, 'UTF-8');
         }
-        
+
         $start = self::UNICODE_START[$this->suit];
         $offset = array_search($this->value, self::VALUES);
+
+        // skip offset 11 which is the unused Knight card in the Unicode representation
+        if ($offset >= 11) {
+            $offset++;
+        }
 
         return mb_chr($start + $offset, 'UTF-8');
     }

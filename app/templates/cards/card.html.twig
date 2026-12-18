@@ -1,0 +1,35 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Playing Cards{% endblock %}
+
+{% block body %}
+    <div class="sub-page-container cards">
+        <h1>Playing Cards</h1>
+        
+        <p>Welcome to the playing cards section!</p>
+
+        <h2>About the classes</h2>
+
+        <h3>Card</h3>
+        <p>
+            Represents a single playing card with a suit, value and Unicode symbol.
+        </p>
+
+        <h3>Hand</h3>
+        <p>
+            Represents a player's hand of cards. Cards can be added to the hand.
+        </p>
+
+        <h3>Deck</h3>
+        <p>
+            Represents a standard deck of 52 playing cards. It can be shuffled
+            and cards can be drawn from it.
+        </p>
+
+        <h3>DeckWithJokers</h3>
+        <p>
+            Extends the Deck class by adding two jokers to the standard deck.
+        </p>
+    </div>
+
+{% endblock %}

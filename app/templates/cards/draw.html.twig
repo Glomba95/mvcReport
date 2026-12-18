@@ -1,0 +1,17 @@
+{% extends "base.html.twig" %}
+
+{% block title %}Draw a Card{% endblock %}
+
+{% block body %}
+    <div class="sub-page-container cards">
+        <h1>Draw a Card</h1>
+        
+        {% if card %}
+            <p>Drawn card: {{ card.getUnicodeSymbol() }}</p>
+        {% else %}
+            <p>The deck is empty!</p>
+        {% endif %}
+
+        <p>Cards remaining: {{ remaining }}</p>
+    </div>
+{% endblock %}
